@@ -1,23 +1,23 @@
 @font-face {
-	font-family: 'DIN Next';
-	src: url('DINNextLTPro-Medium.woff2') format('woff2');
-	font-weight: 500;
-	font-style: normal;
+    font-family: 'DIN Next';
+    src: url('DINNextLTPro-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
 }
 
 body {
-	background-color:black;
-			overflow-x: hidden;
-	width: 100%;
-  height: 100vh;
-  margin: 0;
-  font-family: "DIN Next";
-  color:white;
+    background-color: black;
+    overflow-x: hidden;
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    font-family: "DIN Next";
+    color: white;
 }
 
 
 ::-webkit-scrollbar {
-	display: none;
+    display: none;
 }
 
 div#topDiv {
@@ -43,7 +43,7 @@ div#topDiv {
 }
 
 #hello {
-	margin: 0px;
+    margin: 0px;
 }
 
 #helloDiv {
@@ -65,15 +65,15 @@ div#topDiv {
     width: 100%;
     background-color: white;
     height: 1vh;
-	opacity: 0;
-	mix-blend-mode: exclusion;
+    opacity: 0;
+    mix-blend-mode: exclusion;
     /* display: grid; */
 }
 
 .epicMap {
-	height: 34vh;
-	width: 100%;
-	z-index:1;
+    height: 34vh;
+    width: 100%;
+    z-index: 1;
 }
 
 #map2 {
@@ -104,9 +104,9 @@ div#topDiv {
 }
 
 #whiteBox {
-	width: 100vw;
-	background-color: white;
-	height: 5px;
+    width: 100vw;
+    background-color: white;
+    height: 5px;
 }
 
 #topFlex {
@@ -117,9 +117,10 @@ div#topDiv {
     align-items: center;
 }
 
-#leftStuff, #rightStuff {
+#leftStuff,
+#rightStuff {
     width: 33.33vw;
-	z-index:-1;
+    z-index: -1;
 }
 
 #bodyStuff {
@@ -129,22 +130,29 @@ div#topDiv {
 }
 
 @media (orientation: portrait) {
-	#helloDiv, #nameDiv {
-		font-size: 8vw;
-	}
-	#leftStuff, #rightStuff {
-		width: 10vw;
-		z-index:-1;
-	}	
-	#wave > svg {
-		width:300vw!important;
-	}
-	.item {
-		flex: 0 0 calc(50% - 20px)!important;
-	}
-	#socialsGrid > .item > div > a >img {
-		width: 7vw!important;
-	}	
+
+    #helloDiv,
+    #nameDiv {
+        font-size: 8vw;
+    }
+
+    #leftStuff,
+    #rightStuff {
+        width: 10vw;
+        z-index: -1;
+    }
+
+    #wave>svg {
+        width: 300vw !important;
+    }
+
+    .item {
+        flex: 0 0 calc(50% - 20px) !important;
+    }
+
+    #socialsGrid>.item>div>a>img {
+        width: 7vw !important;
+    }
 }
 
 #wave {
@@ -153,23 +161,23 @@ div#topDiv {
     width: 100vw;
     z-index: 0;
     top: 0;
-	mix-blend-mode:exclusion;
-	overflow: hidden;
+    mix-blend-mode: exclusion;
+    overflow: hidden;
 }
 
 #tiles {
-	height: 34vh;
-	width: 100%;
-  position: absolute;
+    height: 34vh;
+    width: 100%;
+    position: absolute;
 
-  display: grid;
-  grid-template-columns: repeat(var(--columns), 1fr);
-  grid-template-rows: repeat(var(--rows), 1fr);
+    display: grid;
+    grid-template-columns: repeat(var(--columns), 1fr);
+    grid-template-rows: repeat(var(--rows), 1fr);
 }
 
 .tile {
-	background-color: white;
-	mix-blend-mode:exclusion;
+    background-color: white;
+    mix-blend-mode: exclusion;
 }
 
 .item {
@@ -180,25 +188,25 @@ div#topDiv {
     /* padding: 20px; */
     margin: 10px;
     box-sizing: border-box;
-	overflow: hidden;
+    overflow: hidden;
 }
 
 .yesOverflow {
-	overflow: visible!important;
+    overflow: visible !important;
 }
 
 .border {
-    border: white 9px double;	
-    border-radius: 25px;	
-	box-shadow: white 0px 0px 0px;
+    border: white 9px double;
+    border-radius: 25px;
+    box-shadow: white 0px 0px 0px;
 }
 
 /* .grid { */
-    /* display: grid; */
-    /* ////grid-column: 2; */
-    /* grid-template-columns: 1fr 1fr 1fr 1fr; */
-    /* width: auto; */
-    /* grid-gap: 16px; */
+/* display: grid; */
+/* ////grid-column: 2; */
+/* grid-template-columns: 1fr 1fr 1fr 1fr; */
+/* width: auto; */
+/* grid-gap: 16px; */
 /* } */
 
 
@@ -207,18 +215,18 @@ div#topDiv {
     /* ////grid-column: 2; */
     /* grid-template-columns: 1fr 1fr 1fr 1fr; */
     /* width: auto; */
-    /* grid-gap: 16px; */	
+    /* grid-gap: 16px; */
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
 }
 
-.item > div > a > img {
-	width:100%
+.item>div>a>img {
+    width: 100%
 }
 
-.item > div > a{
-	width:100%
+.item>div>a {
+    width: 100%
 }
 
 .imgDiv {
@@ -228,7 +236,7 @@ div#topDiv {
 }
 
 .inline {
-	display:inline;
+    display: inline;
 }
 
 #socialsDiv {
@@ -242,12 +250,12 @@ div#topDiv {
     grid-gap: 3vw;
 }
 
-#socialsGrid > .item > div > a >img {
+#socialsGrid>.item>div>a>img {
     width: 5vw;
-	height: auto;
+    height: auto;
 }
 
-#bodyStuff > h1 {
-	text-align:center;
-	margin-top:2em;
+#bodyStuff>h1 {
+    text-align: center;
+    margin-top: 2em;
 }
