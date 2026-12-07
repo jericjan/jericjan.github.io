@@ -276,11 +276,19 @@ addGridItems("#sitesGrid", [
 	['Pomodoro but Better','pomo.png','https://pomodoro-but-better.netlify.app/'],
 	['Bad Apple But Browser Windows','bapple.webp','https://bad-apple-but-browser-windows.netlify.app/'],
 	['Fubuki Stereo Test','foob.png','https://fubuki-stereo-test.netlify.app/'],
-	['Tic Tac Shion!','shion.png','https://tic-tac-shion.netlify.app/']
+	['Tic Tac Shion!','shion.png','https://tic-tac-shion.netlify.app/'],
+	['URL Params Displayer', 'param-displayer.png', 'https://url-parameters-displayer.netlify.app/']
 ])
-
+addGridItems("#slopGrid", [
+	['Clipboard Stitcher', 'image-stitcher.png', 'https://clipboard-stitcher.netlify.app/'],
+	["Subjective Binary Searcher", 'binary-search.png', 'https://subjective-binary-searcher.netlify.app/']
+])
+addGridItems("#revivalGrid", [
+	['Streamtyper', 'streamtyper.png', 'https://streamtyper.netlify.app/'],
+])
 addGridItems("#extensionsGrid", [
-	['Kur0\'s Tab Purger','tabPurger.png','https://github.com/jericjan/tab-purger ']
+	['Kur0\'s Tab Purger','tabPurger.png','https://github.com/jericjan/tab-purger'],
+	['Youtube Progress Tracker', 'ypt.png', 'https://github.com/jericjan/yt-progress-tracker']
 ])
 
 addGridItems("#BetterCordGrid", [
