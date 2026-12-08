@@ -295,6 +295,11 @@ addGridItems("#sitesGrid", [
     "param-displayer.png",
     "https://url-parameters-displayer.netlify.app/",
   ],
+  [
+    "Pan the Bread Karaoke Map",
+    "pan-map.png",
+    "https://pan-karaoke-map.vercel.app/",
+  ],
 ]);
 addGridItems("#slopGrid", [
   [
@@ -361,6 +366,44 @@ addGridItems("#userscriptsGrid", [
     "Honkai Anti-Entropy VN Scroll Fix",
     "honkai_AE_VN.jpg",
     "https://greasyfork.org/en/scripts/443106-anti-entropy-vn-scroll-fix",
+  ],
+]);
+
+addGridItems("#otherProjectsGrid", [
+  [
+    "Pan the Bread Karaoke Map (Obsidian version)",
+    "pan-map-obsidian.png",
+    "https://github.com/jericjan/pan-the-bread-song-map",
+  ],
+  [
+    "Gamebanana mods",
+    "kafka.png",
+    "https://gamebanana.com/members/submissions/sublog/1410068",
+  ],
+  [
+    "Steam workshop mods (mostly L4D2)",
+    "pan-charger.jfif",
+    "https://steamcommunity.com/id/Kur0shite/myworkshopfiles/",
+  ],
+  [
+    "Retro YT Sim Mods",
+    "yt-sim.png",
+    "https://github.com/stars/jericjan/lists/my-retro-yt-sim-mods",
+  ],
+  [
+    "Reverse Engineering Projects",
+    "reverse-eng.png",
+    "https://github.com/stars/jericjan/lists/my-reverse-engineering-projects",
+  ],
+  [
+    "Linux-specific projects",
+    "amadeus.png",
+    "https://github.com/stars/jericjan/lists/my-linux-projects",
+  ],
+  [
+    "Windows rice projects",
+    "zebar.jpg",
+    "https://github.com/stars/jericjan/lists/my-windows-rices",
   ],
 ]);
 
