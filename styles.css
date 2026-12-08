@@ -259,3 +259,7 @@ div#topDiv {
     text-align: center;
     margin-top: 2em;
 }
+
+#bodyStuff>p {
+    text-align: center;
+}

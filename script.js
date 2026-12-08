@@ -257,12 +257,16 @@ function addGridItems(parentSelector, sitesList) {
     let title = site[0];
     let img = site[1];
     let url = site[2];
+    let tooltip = site.length > 3 ? site.at(3) : undefined;
     let templateHTML = $($("#itemTemplate").html());
     let template = $(parentSelector).append(templateHTML);
     let imgElem = templateHTML.children("div").children("a").children("img");
     imgElem.attr("src", `img/${img}`);
     templateHTML.children("p").html(title);
     imgElem.css("cursor", "pointer");
+    if (tooltip) {
+      imgElem.attr("title", tooltip);
+    }
     templateHTML.children("div").children("a").attr("href", url);
   });
 }
@@ -272,33 +276,49 @@ addGridItems("#sitesGrid", [
     "Unus Annus Age Counter",
     "ageCounter.png",
     "https://jericjan.github.io/unus-annus-age-counter",
+    "Find out how many dayes you've been born in Unus Annus style! (Also has a countdown mode)",
   ],
   [
     "YT to MP3 w/ croppable album art",
     "yt2Mp3.png",
     "https://yt-to-mp3-with-croppable-album-art.netlify.app/",
+    "Turn a YouTube URL into an MP3 with album art that you can crop!",
   ],
   [
     "Pomodoro but Better",
     "pomo.png",
     "https://pomodoro-but-better.netlify.app/",
+    "My take on the pomodoro method",
   ],
   [
     "Bad Apple But Browser Windows",
     "bapple.webp",
     "https://bad-apple-but-browser-windows.netlify.app/",
+    "Bad Apple but each pixel is a browser window",
   ],
-  ["Fubuki Stereo Test", "foob.png", "https://fubuki-stereo-test.netlify.app/"],
-  ["Tic Tac Shion!", "shion.png", "https://tic-tac-shion.netlify.app/"],
+  [
+    "Fubuki Stereo Test",
+    "foob.png",
+    "https://fubuki-stereo-test.netlify.app/",
+    "Test your left and right speaker with Shirakami Fubuki!",
+  ],
+  [
+    "Tic Tac Shion!",
+    "shion.png",
+    "https://tic-tac-shion.netlify.app/",
+    "Play the classic tic-tac-toe on Shion's belly",
+  ],
   [
     "URL Params Displayer",
     "param-displayer.png",
     "https://url-parameters-displayer.netlify.app/",
+    "If you ever need to cleanly display URL parameters from a site then this is for you!",
   ],
   [
     "Pan the Bread Karaoke Map",
     "pan-map.png",
     "https://pan-karaoke-map.vercel.app/",
+    "A site tracking every song Pan has ever sung",
   ],
 ]);
 addGridItems("#slopGrid", [
@@ -306,40 +326,60 @@ addGridItems("#slopGrid", [
     "Clipboard Stitcher",
     "image-stitcher.png",
     "https://clipboard-stitcher.netlify.app/",
+    "Stitch together images from clipboard instantly!",
   ],
   [
     "Subjective Binary Searcher",
     "binary-search.png",
     "https://subjective-binary-searcher.netlify.app/",
+    "Find a specific goal value between two numbers",
   ],
 ]);
 addGridItems("#revivalGrid", [
-  ["Streamtyper", "streamtyper.png", "https://streamtyper.netlify.app/"],
+  [
+    "Streamtyper",
+    "streamtyper.png",
+    "https://streamtyper.netlify.app/",
+    "A minimal site for distraction-free stream-of-consciousness writing (by fuchstim)",
+  ],
 ]);
 addGridItems("#extensionsGrid", [
   [
     "Kur0's Tab Purger",
     "tabPurger.png",
     "https://github.com/jericjan/tab-purger",
+    "A tab manager where you can search and close all matches",
   ],
   [
     "Youtube Progress Tracker",
     "ypt.png",
     "https://github.com/jericjan/yt-progress-tracker",
+    "Track your completion progress on YouTube videos!",
   ],
 ]);
 
 addGridItems("#BetterCordGrid", [
-  ["Beeping DMs", "beepingDMs.png", "https://github.com/jericjan/BeepingDMs"],
+  [
+    "Beeping DMs",
+    "beepingDMs.png",
+    "https://github.com/jericjan/BeepingDMs",
+    "Plays a constant beeping sound when somebody has DM'd you on Discord",
+  ],
   [
     "Copy Discord Reactions",
     "copyReactions.png",
     "https://github.com/jericjan/CopyDiscordReactions",
+    "Copies to the clipboard all users that have reacted to a message",
   ],
 ]);
 
 addGridItems("#dBotGrid", [
-  ["Kur0 sus bot", "susBot.png", "https://github.com/jericjan/Kur0bot"],
+  [
+    "Kur0 sus bot",
+    "susBot.png",
+    "https://github.com/jericjan/Kur0bot",
+    "A very wacky Discord bot is all I'll say",
+  ],
 ]);
 
 addGridItems("#appsGrid", [
@@ -347,12 +387,19 @@ addGridItems("#appsGrid", [
     "Honkai CG Extractor",
     "CGExtractor.png",
     "https://github.com/jericjan/honkai-cg-extractor",
+    "Extracts all CGs from Honkai Impact 3rd (idk if this still works)",
   ],
-  ["File Sorter", "fileSorter.png", "https://github.com/jericjan/FileSorter"],
+  [
+    "File Sorter",
+    "fileSorter.png",
+    "https://github.com/jericjan/FileSorter",
+    "A tool that helps you manually sort files with as little effort as possible",
+  ],
   [
     "After DL Shutdown",
     "afterDL.png",
     "https://github.com/jericjan/after-dl-shutdown",
+    "Shuts down your PC once a file is finished downloading / not being written to"
   ],
 ]);
 
@@ -361,11 +408,13 @@ addGridItems("#userscriptsGrid", [
     "ismyinternetworking.com (EVA edition)",
     "EVA.png",
     "https://greasyfork.org/en/scripts/431863-ismyinternetworking-com-eva-edition",
+    "Makes that site look like a fancy Evangelion UI thing"
   ],
   [
     "Honkai Anti-Entropy VN Scroll Fix",
     "honkai_AE_VN.jpg",
     "https://greasyfork.org/en/scripts/443106-anti-entropy-vn-scroll-fix",
+    "VN site doesn't work anymore tho"
   ],
 ]);
 
@@ -374,36 +423,43 @@ addGridItems("#otherProjectsGrid", [
     "Pan the Bread Karaoke Map (Obsidian version)",
     "pan-map-obsidian.png",
     "https://github.com/jericjan/pan-the-bread-song-map",
+    "The Obsidian vault version of the karaoke map. Has a 3D map and everything"
   ],
   [
     "Gamebanana mods",
     "kafka.png",
     "https://gamebanana.com/members/submissions/sublog/1410068",
+    "Made a bunch of mods on gamebanana. Mostly HSR and HI3."
   ],
   [
     "Steam workshop mods (mostly L4D2)",
     "pan-charger.jfif",
     "https://steamcommunity.com/id/Kur0shite/myworkshopfiles/",
+    "I mostly made L4D2 mods and Wallpaper Engine submissions"
   ],
   [
     "Retro YT Sim Mods",
     "yt-sim.png",
     "https://github.com/stars/jericjan/lists/my-retro-yt-sim-mods",
+    "Great fucking game. It's dead tho but may be updated soon."
   ],
   [
     "Reverse Engineering Projects",
     "reverse-eng.png",
     "https://github.com/stars/jericjan/lists/my-reverse-engineering-projects",
+    "Mostly CCTV camera stuff"
   ],
   [
     "Linux-specific projects",
     "amadeus.png",
     "https://github.com/stars/jericjan/lists/my-linux-projects",
+    "My linux era where i just did a bunch of rice/dotfile shenanigans"
   ],
   [
     "Windows rice projects",
     "zebar.jpg",
     "https://github.com/stars/jericjan/lists/my-windows-rices",
+    "This one just has one windows rice but pretty proud of it"
   ],
 ]);
 
